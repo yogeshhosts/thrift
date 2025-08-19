@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoThrift Store - Sustainable Fashion at Unbeatable Prices</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Instagram Banner -->
+    <div class="instagram-banner">
+        <div class="container">
+            <div class="flex items-center justify-center gap-8">
+                <i class="fab fa-instagram"></i>
+                <span>Order directly from our Instagram page @ecothriftstore for instant updates!</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container flex items-center justify-between">
+            <div class="logo">
+                <h2>EcoThrift Store</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <i class="fas fa-shopping-cart"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- REDESIGNED Hero Section with Animated Text and 3D Clothing -->
+    <section id="home" class="hero-redesigned">
+        <!-- 3D Clothing Items Moving Left to Right -->
+        <div class="clothing-3d-container">
+            <div class="clothing-item clothing-shirt" style="animation-delay: 0s;">
+                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=400&fit=crop&crop=center" alt="3D Shirt" />
+            </div>
+            <div class="clothing-item clothing-dress" style="animation-delay: 2s;">
+                <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=400&h=500&fit=crop&crop=center" alt="3D Dress" />
+            </div>
+            <div class="clothing-item clothing-shoes" style="animation-delay: 4s;">
+                <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400&h=300&fit=crop&crop=center" alt="3D Shoes" />
+            </div>
+            <div class="clothing-item clothing-bag" style="animation-delay: 1s;">
+                <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=400&fit=crop&crop=center" alt="3D Bag" />
+            </div>
+            <div class="clothing-item clothing-jacket" style="animation-delay: 3s;">
+                <img src="https://images.unsplash.com/photo-1521498542256-5aeb47ba2b36?w=400&h=500&fit=crop&crop=center" alt="3D Jacket" />
+            </div>
+            <div class="clothing-item clothing-pants" style="animation-delay: 5s;">
+                <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=400&h=600&fit=crop&crop=center" alt="3D Pants" />
+            </div>
+            <div class="clothing-item clothing-sneakers" style="animation-delay: 6s;">
+                <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=400&h=300&fit=crop&crop=center" alt="3D Sneakers" />
+            </div>
+            <div class="clothing-item clothing-blazer" style="animation-delay: 7s;">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=500&fit=crop&crop=center" alt="3D Blazer" />
+            </div>
+            <div class="clothing-item clothing-handbag" style="animation-delay: 1.5s;">
+                <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=400&h=400&fit=crop&crop=center" alt="3D Handbag" />
+            </div>
+            <div class="clothing-item clothing-boots" style="animation-delay: 8s;">
+                <img src="https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=400&h=400&fit=crop&crop=center" alt="3D Boots" />
+            </div>
+        </div>
+
+        <!-- Animated Text in Center -->
+        <div class="animated-text-container">
+            <div class="animated-text">
+                <span class="text-word active">CLOTHES</span>
+                <span class="text-word">SHOES</span>
+                <span class="text-word">BAGS</span>
+                <span class="text-word">ACCESSORIES</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Action Button -->
+    <button class="floating-btn" onclick="redirectToStore()">
+        <i class="fas fa-store"></i>
+        <span>Shop Store</span>
+    </button>
+
+    <!-- Discount Section -->
+    <section class="discount-section">
+        <div class="container">
+            <div class="discount-content">
+                <div class="discount-badge">UP TO</div>
+                <div class="discount-percentage">90% OFF</div>
+                <h2>Incredible Discounts</h2>
+                <p>Heavy markdowns on premium brands</p>
+                <div class="discount-decorations">
+                    <span class="decoration">✨</span>
+                    <span class="decoration">🔥</span>
+                    <span class="decoration">💥</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRENDY Latest Launches Carousel -->
+    <section class="latest-launches">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Latest Launches</h2>
+                <div class="section-subtitle">Handpicked trendy pieces just for you</div>
+            </div>
+            <div class="carousel-container">
+                <button class="carousel-btn carousel-btn-prev" onclick="moveCarousel(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="carousel">
+                    <div class="carousel-track" id="carouselTrack">
+                        <!-- Products will be populated by JavaScript -->
+                    </div>
+                </div>
+                <button class="carousel-btn carousel-btn-next" onclick="moveCarousel(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Process Section -->
+    <section class="about-process">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2>Why Choose Our Thrift Store?</h2>
+                    <div class="process-points">
+                        <div class="point">
+                            <div class="point-icon">
+                                <i class="fas fa-hand-paper"></i>
+                            </div>
+                            <div class="point-content">
+                                <h3>Handpicked Selection</h3>
+                                <p>Every piece is carefully chosen by our expert team</p>
+                            </div>
+                        </div>
+                        <div class="point">
+                            <div class="point-icon">
+                                <i class="fas fa-search"></i>
+                            </div>
+                            <div class="point-content">
+                                <h3>Quality Inspection</h3>
+                                <p>Rigorous 15-point quality check on every item</p>
+                            </div>
+                        </div>
+                        <div class="point">
+                            <div class="point-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <div class="point-content">
+                                <h3>Sustainability Focus</h3>
+                                <p>Promoting circular fashion for a greener planet</p>
+                            </div>
+                        </div>
+                        <div class="point">
+                            <div class="point-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <div class="point-content">
+                                <h3>Authentic Brands</h3>
+                                <p>Only genuine branded items make it to our store</p>
+                            </div>
+                        </div>
+                        <div class="point">
+                            <div class="point-icon">
+                                <i class="fas fa-tag"></i>
+                            </div>
+                            <div class="point-content">
+                                <h3>Affordable Luxury</h3>
+                                <p>Premium quality at thrift store prices</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=500&h=600&fit=crop" alt="Thrift store interior" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SMOOTH COD Section with Graphics & Light Colors -->
+    <section class="cod-section">
+        <!-- Flowing Background Shapes -->
+        <div class="cod-bg-shapes">
+            <div class="flowing-shape flow-1"></div>
+            <div class="flowing-shape flow-2"></div>
+            <div class="flowing-shape flow-3"></div>
+            <div class="soft-gradient-overlay"></div>
+        </div>
+
+        <div class="container">
+            <div class="cod-content">
+                <div class="cod-header">
+                    <div class="cod-icon-container">
+                        <div class="delivery-truck-graphic">
+                            <i class="fas fa-shipping-fast"></i>
+                        </div>
+                    </div>
+                    <h2>Cash on Delivery Available</h2>
+                    <p class="cod-subtitle">Pay when you receive - Simple, Safe & Secure</p>
+                </div>
+
+                <div class="cod-benefits-grid">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3>Inspect Before Payment</h3>
+                        <p>Check quality and fit before paying</p>
+                        <div class="floating-icon icon-1">👀</div>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <h3>Free Delivery</h3>
+                        <p>No delivery charges on COD orders</p>
+                        <div class="floating-icon icon-2">🚚</div>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-credit-card"></i>
+                        </div>
+                        <h3>No Online Payment</h3>
+                        <p>Pay cash to our delivery partner</p>
+                        <div class="floating-icon icon-3">💳</div>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>100% Secure</h3>
+                        <p>Safe and trusted transactions</p>
+                        <div class="floating-icon icon-4">🔒</div>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Pan India Delivery</h3>
+                        <p>Available across all major cities</p>
+                        <div class="floating-icon icon-5">📍</div>
+                    </div>
+                </div>
+
+                <div class="payment-security-section">
+                    <div class="security-badges">
+                        <div class="badge">
+                            <i class="fas fa-lock"></i>
+                            <span>Secure</span>
+                        </div>
+                        <div class="badge">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Verified</span>
+                        </div>
+                        <div class="badge">
+                            <i class="fas fa-star"></i>
+                            <span>Trusted</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>EcoThrift Store</h3>
+                    <p>Sustainable fashion for a better tomorrow</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/ecothriftstore" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" target="_blank">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" target="_blank">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#shop">Shop</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> +91-9876543210</p>
+                        <p><i class="fas fa-envelope"></i> hello@ecothriftstore.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Mumbai, Maharashtra</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for latest updates</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email" class="form-control">
+                        <button class="btn btn--primary">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 EcoThrift Store. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
